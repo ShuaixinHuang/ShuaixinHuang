@@ -83,6 +83,16 @@
 <h3>📌 Selected Projects</h3>
 
 <table>
+<tr><th align="left">Project</th><th align="left">What you can do</th></tr>
+<tr><td><a href="https://github.com/ShuaixinHuang/sculta-rattle">Sculta Rattle</a></td><td>Build parametric 3D parts and export OBJ models.</td></tr>
+<tr><td><a href="https://github.com/ShuaixinHuang/deepseek-harness-desktop">DeepSeek Harness Desktop</a></td><td>Run a coding agent in a local desktop workspace.</td></tr>
+<tr><td><a href="https://github.com/ShuaixinHuang/rea-aegis">REAegis</a></td><td>Audit release artifacts and verify their inventories.</td></tr>
+<tr><td><a href="https://github.com/ShuaixinHuang/agent-splash-bot">AgentSplash Bot</a></td><td>Customize startup animations for desktop AI apps.</td></tr>
+<tr><td><a href="https://github.com/ShuaixinHuang/GPT-Calculator">GPT Calculator</a></td><td>Explore an ESP32 expansion for TI graphing calculators.</td></tr>
+<tr><td><a href="https://github.com/ShuaixinHuang/JOBO">JOBO</a></td><td>Browse vocational education and study pathways in Chinese.</td></tr>
+</table>
+
+<table>
 <tr>
 <td align="center">
 <a href="https://github.com/ShuaixinHuang/awesome-robotics"><b>🤖 awesome-robotics</b></a><br/>
