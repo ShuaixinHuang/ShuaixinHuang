@@ -84,12 +84,12 @@
 
 <table>
 <tr><th align="left">Project</th><th align="left">What you can do</th></tr>
-<tr><td><a href="https://github.com/ShuaixinHuang/sculta-rattle">Sculta Rattle</a></td><td>Build parametric 3D parts and export OBJ models.</td></tr>
+<tr><td><a href="https://github.com/ShuaixinHuang/sculta-rattle">Sculta Rattle</a></td><td>Model parts and animate camera moves in <a href="https://github.com/ShuaixinHuang/sculta-rattle/releases">offline Studio</a>.</td></tr>
 <tr><td><a href="https://github.com/ShuaixinHuang/deepseek-harness-desktop">DeepSeek Harness Desktop</a></td><td>Run a coding agent in a local desktop workspace.</td></tr>
-<tr><td><a href="https://github.com/ShuaixinHuang/rea-aegis">REAegis</a></td><td>Audit release artifacts and verify their inventories.</td></tr>
-<tr><td><a href="https://github.com/ShuaixinHuang/agent-splash-bot">AgentSplash Bot</a></td><td>Customize startup animations for desktop AI apps.</td></tr>
+<tr><td><a href="https://github.com/ShuaixinHuang/rea-aegis">REAegis</a></td><td>Check release packages for exposed source files. <a href="https://github.com/ShuaixinHuang/rea-aegis/blob/main/docs/README.zh-CN.md">中文指南</a></td></tr>
+<tr><td><a href="https://github.com/ShuaixinHuang/agent-splash-bot">AgentSplash Bot</a></td><td>Preview three desktop effects with <a href="https://github.com/ShuaixinHuang/agent-splash-bot/releases/tag/v0.2.0">Aurora Boot</a>.</td></tr>
 <tr><td><a href="https://github.com/ShuaixinHuang/GPT-Calculator">GPT Calculator</a></td><td>Explore an ESP32 expansion for TI graphing calculators.</td></tr>
-<tr><td><a href="https://github.com/ShuaixinHuang/JOBO">JOBO</a></td><td>Browse vocational education and study pathways in Chinese.</td></tr>
+<tr><td><a href="https://github.com/ShuaixinHuang/JOBO">JOBO</a></td><td>Browse study pathways in Chinese or <a href="https://github.com/ShuaixinHuang/JOBO#readme">run the local chat server</a>.</td></tr>
 </table>
 
 <table>
@@ -110,17 +110,17 @@ VLA Models · Humanoid Robots · Robotic Arms · SLAM · Simulation · Embedded 
 <tr>
 <td width="50%" align="center">
 <a href="https://github.com/ShuaixinHuang/Janus-Pro"><b>🔧 Janus-Pro</b></a><br/>
-<sub>One-click deployment for Janus-Pro</sub><br/><br/>
-<img src="https://img.shields.io/github/stars/ShuaixinHuang/Janus-Pro?style=for-the-badge&color=00f0ff&logo=github"/>
+<sub>Run the <a href="https://github.com/ShuaixinHuang/Janus-Pro/blob/main/1B.py">1B</a> or <a href="https://github.com/ShuaixinHuang/Janus-Pro/blob/main/7B.py">7B</a> image and chat demo</sub><br/><br/>
+<img src="https://img.shields.io/github/stars/ShuaixinHuang/Janus-Pro?style=for-the-badge&color=00f0ff&logo=github" alt="Janus-Pro stars"/>
 <br/>
-<img src="https://img.shields.io/github/forks/ShuaixinHuang/Janus-Pro?style=for-the-badge&color=ff00ff&logo=github"/>
+<img src="https://img.shields.io/github/forks/ShuaixinHuang/Janus-Pro?style=for-the-badge&color=ff00ff&logo=github" alt="Janus-Pro forks"/>
 </td>
 <td width="50%" align="center">
 <a href="https://github.com/ShuaixinHuang/image-multiple-angles-3d-camera"><b>🎬 image-multiple-angles-3d-camera</b></a><br/>
-<sub>Generate images from multiple 3D camera angles</sub><br/><br/>
-<img src="https://img.shields.io/github/stars/ShuaixinHuang/image-multiple-angles-3d-camera?style=for-the-badge&color=00f0ff&logo=github"/>
+<sub>Generate new viewpoints. <a href="https://github.com/ShuaixinHuang/image-multiple-angles-3d-camera/blob/main/DEPLOYMENT.md">Windows and Docker setup</a></sub><br/><br/>
+<img src="https://img.shields.io/github/stars/ShuaixinHuang/image-multiple-angles-3d-camera?style=for-the-badge&color=00f0ff&logo=github" alt="image-multiple-angles-3d-camera stars"/>
 <br/>
-<img src="https://img.shields.io/github/forks/ShuaixinHuang/image-multiple-angles-3d-camera?style=for-the-badge&color=ff00ff&logo=github"/>
+<img src="https://img.shields.io/github/forks/ShuaixinHuang/image-multiple-angles-3d-camera?style=for-the-badge&color=ff00ff&logo=github" alt="image-multiple-angles-3d-camera forks"/>
 </td>
 </tr>
 </table>
